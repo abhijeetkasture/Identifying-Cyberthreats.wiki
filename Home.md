@@ -1,0 +1,5 @@
+Welcome to the Identifying-Cyberthreats wiki!
+
+
+This project is aimed at developing a predictive stage for identification of various cyber threats on the internet. Threats have many faces and can be extremely innovative in nature. This makes it difficult to solve them all at once. In one instance there are threats that can penetrate deep into devices and softwares and disrupt the entire service of applications. On the other hand, there are personal threats targeted at people to spread fear such as online bullying. It can become a very serious and widespread issue online in just a short span of time. Hence, to begin with, let us take a look at how we can target specific bullying activity on social networking websites and predict their occurrence to mitigate their damages and create a safe environment for people online.
+Let us start with Twitter and the unethical activities on it.
